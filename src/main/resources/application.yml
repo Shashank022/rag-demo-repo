@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ragdb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+openai:
+  api-key: ${OPENAI_API_KEY}
+  embedding-model: text-embedding-3-small
